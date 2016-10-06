@@ -13,7 +13,11 @@ A [blog](http://timespace.hypotheses.org/) provides outputs and analysis of the 
 
 These are the main forthcoming steps in the development of the model.
 
-* Plan representation with a projection respecting distances
+* Plan representation with a projection respecting distances. The choice of the projection should result from a compromise between two criteria:
+
+     - respect distances
+
+     - stay close to the conventional representation of the earth, because the relief already disrupts shapes.
 
 * Development of transport networks visualisation. Should allow drawing [great circle](https://en.wikipedia.org/wiki/Great_circle) arcs for fast, long distance aerial OD pairs. But is is also necessary to draw longer arcs, up in the air with a length of the arc proportional to the time spent (this is the basis of the model)
 
@@ -25,4 +29,4 @@ These are the main forthcoming steps in the development of the model.
 
 * Historic time. The speed of transport modes varies along time. And new transport modes emerge. This has to be dealt with in the application. Can be included in a separate csv file.
 
-* Treatment of oceans and seas. They belong to the time-space by means of navigations. There is a speed there, very slow nowadays, but was not so slow in ancient times. In the present time-space, the slope will be very steep.
+* Treatment of oceans and seas. They belong to the time-space by means of navigations. There is a speed there, very slow nowadays, but was not that slow in ancient times. In the present time-space, the slope will be very steep.
