@@ -7,13 +7,13 @@ A [blog](http://timespace.hypotheses.org/) provides outputs and analysis of the 
 
 * Showing cities as cones with top of cone at the chorotaxic position of the city, and slope determined by the ratio of maximum speed and terrestrial transport speed.
 
-* Spheric earth representation
+- [x]  Spheric earth representation
 
 ### Future steps
 
 These are the main forthcoming steps in the development of the model.
 
-* Plan representation with a projection respecting distances. The choice of the projection should result from a compromise between two criteria:
+- [ ]  Plan representation with a projection respecting distances. The choice of the projection should result from a compromise between two criteria:
 
      - respect distances
 
