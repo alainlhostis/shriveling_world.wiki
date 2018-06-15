@@ -26,3 +26,6 @@ A [blog](http://timespace.hypotheses.org/) provides outputs and analysis of the 
 - [x] Historic time. The speed of transport modes varies along time. And new transport modes emerge. This has to be dealt with in the application. This is included in a separate csv file.
 
 - [ ] Treatment of oceans and seas. They belong to the time-space by means of navigations. There is a speed there, very slow nowadays, but was not that slow in ancient times. In the present time-space, the slope will be very steep.
+
+### Ideas for future developments
+- [ ] colour the cones with a gradient from altitude zero to centre of earth in order to highlight the best accessible locations (clear) to less accessible (dark)
