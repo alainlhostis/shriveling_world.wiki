@@ -1,7 +1,7 @@
 # Shriveling world project
 A [blog](http://timespace.hypotheses.org/) provides outputs and analysis of the time-space relief cartographic representation model.
 ## Roadmap
-### Steps achieved and tasks to be achieved
+### Steps achieved
 
 - [x]  Use a database of cities with population since 1950 from the [United Nations World Urban Prospects](https://esa.un.org/unpd/wup/) database.
 
@@ -14,6 +14,8 @@ A [blog](http://timespace.hypotheses.org/) provides outputs and analysis of the 
      - respect distances
 
      - stay close to the conventional representation of the earth, because the relief already disrupts shapes.
+
+### Tasks to be achieved
 
 - [ ] Development of transport networks visualisation. Should allow drawing [great circle](https://en.wikipedia.org/wiki/Great_circle) arcs for fast, long distance aerial OD pairs. But is is also necessary to draw longer arcs, up in the air with a length of the arc proportional to the time spent (this is the basis of the model)
 
