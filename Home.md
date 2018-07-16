@@ -19,6 +19,7 @@ A [blog](http://timespace.hypotheses.org/) provides outputs and analysis of the 
 
 - [x] Historic time. The speed of transport modes varies along time. And new transport modes emerge. This has to be dealt with in the application. This is included in a separate csv file.
 
+
 ### Tasks to be achieved
 
 - [ ] Development of transport networks visualisation. Should allow drawing [great circle](https://en.wikipedia.org/wiki/Great_circle) arcs for fast, long distance aerial OD pairs. But is is also necessary to draw longer arcs, up in the air with a length of the arc proportional to the time spent (this is the basis of the model)
@@ -28,6 +29,8 @@ A [blog](http://timespace.hypotheses.org/) provides outputs and analysis of the 
 - [ ] Time-scale. Each view of the shrivelled earth model is associated with a time-scale. This time-scale should evolve when zooming and de zooming and when changing epoch.
 
 - [ ] Treatment of oceans and seas. They belong to the time-space by means of navigations. There is a speed there, very slow nowadays, but was not that slow in ancient times. In the present time-space, the slope will be very steep.
+
+- [ ] change camera to the orthographic projection, so that perspective do not modify graphical distances
 
 ### Ideas for future developments
 - [ ] Colour the cones with a gradient from altitude zero to centre of earth in order to highlight the best accessible locations (clear) to less accessible (dark)
