@@ -26,6 +26,10 @@ A [blog](http://timespace.hypotheses.org/) provides outputs and analysis of the 
 
 - [ ] Names of cities with a threshold on the population size of cities. Cities hidden by the globe should not show on the image.
 
+- [ ] Generate a surface from the cones (cleaning up the down side of the merged cones)
+
+- [ ] Export scene to blender
+
 - [ ] Time-scale. Each view of the shrivelled earth model is associated with a time-scale. This time-scale should evolve when zooming and de zooming and when changing epoch.
 
 - [ ] Treatment of oceans and seas. They belong to the time-space by means of navigations. There is a speed there, very slow nowadays, but was not that slow in ancient times. In the present time-space, the slope will be very steep.
