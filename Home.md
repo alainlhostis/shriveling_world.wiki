@@ -23,7 +23,7 @@ A [blog](http://timespace.hypotheses.org/) provides outputs and analysis of the 
 
 - [x] change camera to the orthographic projection, so that perspective do not modify graphical distances
 
-- [ ] Development of transport networks visualisation. Should allow drawing [great circle](https://en.wikipedia.org/wiki/Great_circle) arcs for fast, long distance aerial OD pairs. But is is also necessary to draw longer arcs, up in the air with a length of the arc proportional to the time spent (this is the basis of the model)
+- [x] Development of transport networks visualisation. Should allow drawing [great circle](https://en.wikipedia.org/wiki/Great_circle) arcs for fast, long distance aerial OD pairs. But is is also necessary to draw longer arcs, up in the air with a length of the arc proportional to the time spent (this is the basis of the model)
 
 - [ ] Names of cities with a threshold on the population size of cities. Cities hidden by the globe should not show on the image.
 
