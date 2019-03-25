@@ -6,7 +6,15 @@ The shriveling world project needs a three dimensional framework. After having s
 
 We chose to use [TypeScript](https://www.typescriptlang.org/) as a more structured approach to coding than simple javascript. This allows a better control on objects and allows to produce modern documentation.
 
-In order to ease the collaborative work on the project, and in order to deal with the complexityu of the project, we chose to use [TSLint](https://palantir.github.io/tslint/) for rigor and readability.
+In order to ease the collaborative work on the project, and in order to deal with the complexity of the project, we chose to use [TSLint](https://palantir.github.io/tslint/) for rigor and readability.
+
+## Renaming the project
+
+_Shriveling world_ being too long and not easy to remember, it may be nice to adopt a more sexy name for the project, here are some ideas:
+
+ * GeoTimeSpace
+ * GeoShrivel 
+ * GeoWarp
 
 ## Roadmap
 ### Tasks
