@@ -1,5 +1,13 @@
 # Shriveling world project
 A [blog](http://timespace.hypotheses.org/) provides outputs and analysis of the time-space relief cartographic representation model.
+
+## General architecture of the project
+The shriveling world project needs a three dimensional framework. After having studied, and then moved away from, the opportunities of Cesium, we chose to mobilize the framework of [https://threejs.org/](https://threejs.org/).
+
+We chose to use [TypeScript](https://www.typescriptlang.org/) as a more structured approach to coding than simple javascript. This allows a better control on objects and allows to produce modern documentation.
+
+In order to ease the collaborative work on the project, and in order to deal with the complexityu of the project, we chose to use [TSLint](https://palantir.github.io/tslint/) for rigor and readability.
+
 ## Roadmap
 ### Tasks
 
