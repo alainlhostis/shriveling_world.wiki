@@ -34,7 +34,7 @@ Execute the following instruction:
 - `cd Documents`
 - `git clone https://github.com/theworldisnotflat/shriveling_world.git`
 - `cd shriveling_world/`
-- `npm i`
+- `sudo npm i` (the first time only, then simply `npm i`)
 - `gulp`
 - `gulp server`
 
