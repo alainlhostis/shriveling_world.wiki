@@ -16,6 +16,28 @@ _Shriveling world_ being too long and not easy to remember, it may be nice to ad
  * GeoShrivel 
  * GeoWarp
 
+## Install on a fresh Ubuntu 18.04 machine
+Execute the following instruction:
+- `sudo apt update `
+- `sudo apt install chromium-browser`
+- `sudo apt install curl`
+- `curl -sL https://deb.nodesource.com/setup_11.x | sudo -E bash -`
+- `sudo apt-get install -y nodejs`
+- `npm install node`
+- `npm --help`
+- `sudo npm install -g npm@next`
+- `sudo npm cache clean -f`
+- `sudo npm install -g n`
+- `sudo n stable`
+- `sudo apt install git`
+- `sudo npm install gulp -g`
+- `cd Documents`
+- `git clone https://github.com/theworldisnotflat/shriveling_world.git`
+- `cd shriveling_world/`
+- `npm i`
+- `gulp`
+- `gulp server`
+
 ## Roadmap
 ### Tasks
 
