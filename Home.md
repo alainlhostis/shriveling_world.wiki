@@ -37,7 +37,7 @@ Execute the following instruction:
 - `sudo npm i` (the first time only, then simply `npm i`)
 - `gulp`
 - `gulp server`
-
+Then open in browser this adress http://localhost:8080.
 ## Roadmap
 ### Tasks
 
