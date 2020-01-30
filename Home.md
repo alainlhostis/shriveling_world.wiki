@@ -75,4 +75,4 @@ Then open in browser this adress http://localhost:8080.
 - [ ] Interface to input files (in complement to the drag'n'drop)
 
 ### Ideas for future developments
-- [ ] Colour the cones with a gradient from altitude zero to centre of earth in order to highlight the best accessible locations (clear) to less accessible (dark)
+- [ ] Colour the cones with a gradient from altitude zero to centre of earth in order to highlight the best accessible locations (clear) to less accessible (dark) to and from cities
