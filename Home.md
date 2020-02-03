@@ -24,7 +24,6 @@ Execute the following instruction:
 - `curl -sL https://deb.nodesource.com/setup_11.x | sudo -E bash -`
 - `sudo apt-get install -y nodejs`
 - `npm install node`
-- `npm --help`
 - `sudo npm install -g npm@next`
 - `sudo npm cache clean -f`
 - `sudo npm install -g n`
