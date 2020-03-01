@@ -66,6 +66,8 @@ Then open in browser this adress http://localhost:8080.
 
 - [x] Development of transport networks visualisation. Should allow drawing [great circle](https://en.wikipedia.org/wiki/Great_circle) arcs for fast, long distance aerial OD pairs. But is is also necessary to draw longer arcs, up in the air with a length of the arc proportional to the time spent (this is the basis of the model)
 
+- [x] Interface to input files (in complement to the drag'n'drop)
+
 - [ ] Extruding continents/countries. This step aims at cutting the group of cones at the shoreline. Cones represent terrestrial time-space and hence do not extend on seas and oceans. This approach also makes it possible to produce country maps.
 
 - [ ] Generate a single surface from the cones (cleaning up the down side of the merged cones), or a thin volume
@@ -74,9 +76,9 @@ Then open in browser this adress http://localhost:8080.
 
 - [ ] Names of cities with a threshold on the population size of cities. Cities hidden by the globe should not show on the image.
 
-- [ ] Treatment of oceans and seas. They belong to the time-space by means of navigations. There is a speed there, very slow nowadays, but was not that slow in ancient times. In the present time-space, the slope will be very steep.
-
-- [ ] Interface to input files (in complement to the drag'n'drop)
+- [ ] Treatment of oceans and seas. They belong to the time-space by means of navigation. There is a speed there, very slow nowadays, but was not that slow in ancient times. In the present time-space, the slope will be very steep.
+ 
+- [ ] The possibility to draw complex cones and "horse saddles" cf issue #66
 
 ### Ideas for future developments
 - [ ] Colour the cones with a gradient from altitude zero to centre of earth in order to highlight the best accessible locations (clear) to less accessible (dark) to and from cities
