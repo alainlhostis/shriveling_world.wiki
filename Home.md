@@ -1,10 +1,10 @@
 # Shriveling world project
 A [blog](http://timespace.hypotheses.org/) provides outputs and analysis of the time-space relief cartographic representation model.
 
-## Sponsors
+## Support and grants
 Funds have been used to support the code development of the project.
 * The project has benefited from funding from the laboratory [LVMT](http://lvmt.fr/?lang=en) in 2018 and 2019
-* The project has benefited from a BQR funding from [Université Paris Est Marne la Vallée](http://www.u-pem.fr/) in 2019. 
+* The project has benefited from a BQR grant funding from [Université Paris Est Marne la Vallée](http://www.u-pem.fr/) in 2019. 
 
 ## General architecture of the project
 The shriveling world project needs a three dimensional framework. After having studied, and then moved away from, the opportunities of Cesium, we chose to mobilize the framework of [https://threejs.org/](https://threejs.org/).
