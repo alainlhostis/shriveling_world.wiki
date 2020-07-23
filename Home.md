@@ -10,7 +10,7 @@ Funds have been used to support the code development of the project.
 ## General architecture of the project
 The shriveling world project needs a three dimensional framework. After having studied, and then moved away from, the opportunities of Cesium, we chose to mobilize the framework of [https://threejs.org/](https://threejs.org/).
 
-We chose to use [TypeScript](https://www.typescriptlang.org/) as a more structured approach to coding than simple javascript. This allows a better control on objects and allows to produce modern documentation.
+We chose to use [TypeScript](https://www.typescriptlang.org/) as a more structured approach to coding than simple javascript. This allows to better support collaborative development, and allows to produce modern documentation.
 
 In order to ease the collaborative work on the project, and in order to deal with the complexity of the project, we chose to use [TSLint](https://palantir.github.io/tslint/) for rigor and readability.
 
