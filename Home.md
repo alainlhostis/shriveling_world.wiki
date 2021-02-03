@@ -79,7 +79,8 @@ Then open in browser this adress http://localhost:8080.
 
 - [ ] Treatment of oceans and seas. They belong to the time-space by means of navigation. There is a speed there, very slow nowadays, but was not that slow in ancient times. In the present time-space, the slope will be very steep.
  
-- [ ] The possibility to draw complex cones and "horse saddles" cf issue #66
+- [x] The possibility to draw complex cones 
+- [ ] draw cones as  "horse saddles" cf issue #66
 
 ### Ideas for future developments
 - [ ] Colour the cones with a gradient from altitude zero to centre of earth in order to highlight the best accessible locations (clear) to less accessible (dark) to and from cities
