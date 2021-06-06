@@ -1,5 +1,5 @@
 # Shriveling world project
-A [blog](http://timespace.hypotheses.org/) provides outputs and analysis of the time-space relief cartographic representation model.
+A [scientific blog](http://timespace.hypotheses.org/) provides outputs and analysis of the time-space relief cartographic representation model.
 
 ## Support and grants
 Funds have been used to support the code development of the project.
