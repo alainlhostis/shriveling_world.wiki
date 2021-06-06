@@ -16,11 +16,13 @@ In order to ease the collaborative work on the project, and in order to deal wit
 
 ## Renaming the project
 
-_Shriveling world_ being too long and not easy to remember, it may be nice to adopt a more sexy name for the project, here are some ideas:
+> _Shriveling world_ being too long and not easy to remember, it may be nice to adopt a more sexy name for the project, here are some ideas:
 
- * GeoTimeSpace
- * GeoShrivel 
- * GeoWarp
+>  * GeoTimeSpace
+>  * GeoShrivel 
+>  * GeoWarp
+
+This idea of renaming the project has been abandoned in 2020. Following the suggestion of @phbrbr we decided to keep the word 'shriveling' to name the project, in order to retain the thickness it conveys. In order to explain this word, it is necessary to tell [a nice intellectual story](https://timespace.hypotheses.org/147).
 
 ## Install on a fresh Ubuntu 18.04 machine
 Execute the following instruction:
@@ -40,8 +42,8 @@ Execute the following instruction:
 - `git clone https://github.com/theworldisnotflat/shriveling_world.git`
 - `cd shriveling_world/`
 - `sudo npm i` (the first time only, then simply `npm i`)
-- `gulp`
-- `gulp server`
+- `npm run build`
+- `gulp run dev`
 
 Then open in browser this adress http://localhost:8080.
 ## Roadmap
